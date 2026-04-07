@@ -1,0 +1,23 @@
+[
+  {
+    "book_name": "NodeJS Basics",
+    "book_author": "Ryan Dahl",
+    "book_price": 500,
+    "book_publisher": "Tech Press",
+    "book_year": 2022
+  },
+  {
+    "book_name": "JavaScript Guide",
+    "book_author": "Brendan Eich",
+    "book_price": 450,
+    "book_publisher": "Web Publisher",
+    "book_year": 2021
+  },
+  {
+    "book_name": "DBMS Guide",
+    "book_author": "Harsh Satputa",
+    "book_price": 560,
+    "book_publisher": "data scraping",
+    "book_year": 2025
+  }
+]
